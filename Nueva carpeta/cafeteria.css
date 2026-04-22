@@ -1,0 +1,279 @@
+:root {
+    --color-fondo: #fcfaf7;
+    --color-primario: #4a3728; /* Marrón café */
+    --color-secundario: #d4a373; /* Tono tierra suave */
+    --color-acento: #e9edc9; /* Crema */
+    --texto: #2b2d42;
+    --fuente-titulo: 'Playfair Display', serif;
+    --fuente-cuerpo: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--texto);
+    font-family: var(--fuente-cuerpo);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header & Navbar */
+header {
+    background: rgba(252, 250, 247, 0.95);
+    padding: 1.5rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+header.sticky {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: var(--fuente-titulo);
+    font-size: 1.8rem;
+    color: var(--color-primario);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--color-primario);
+    margin-left: 2rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: var(--color-secundario);
+}
+
+/* Hero Section */
+.hero {
+    padding: 150px 5% 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-family: var(--fuente-titulo);
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--color-primario);
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background-color: var(--color-primario);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--color-secundario);
+    transform: translateY(-3px);
+}
+
+.hero-images {
+    position: relative;
+}
+
+.img-interior {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 20px 20px 0 var(--color-acento);
+}
+
+.img-exterior {
+    width: 250px;
+    position: absolute;
+    bottom: -40px;
+    left: -40px;
+    border: 8px solid white;
+    border-radius: 10px;
+}
+
+/* Secciones Generales */
+.section-title {
+    text-align: center;
+    font-family: var(--fuente-titulo);
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--color-primario);
+}
+
+.menu-section, .events, .about {
+    padding: 100px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.menu-category h3 {
+    border-bottom: 2px solid var(--color-secundario);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-family: var(--fuente-titulo);
+}
+
+.menu-category ul {
+    list-style: none;
+}
+
+.menu-category li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.milk-options {
+    background: var(--color-acento);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.milk-options2 {
+    background: var(--color-acento);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 35px;
+    font-size: 0.9rem;
+}
+
+/* Info Card Cafe */
+.coffee-sales {
+    margin-top: 50px;
+    background: var(--color-primario);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #f4efea;
+    padding: 60px 5% 20px;
+    text-align: center;
+}
+
+.social-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.copy {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; text-align: center; }
+    .hero p { margin: 0 auto 2rem; }
+    .img-exterior { display: none; }
+    .nav-links { display: none; } /* Aquí se podría añadir un menú hamburguesa */
+}
+
+/* Color normal del enlace */
+.mi-enlace {
+    text-decoration: none; /* Quita el subrayado */
+    color: #4B2C20;        /* Color marrón café inicial */
+    transition: color 0.3s ease; /* Hace que el cambio de color sea suave */
+}
+
+/* Color cuando el ratón está encima (Hover) */
+.mi-enlace:hover {
+    color: #d4a373;        /* Cambia a un naranja vibrante al pasar el ratón */
+}
+
+
+    /* El contenedor principal se convierte en "flex" */
+    .about-container {
+        display: flex;
+        flex-direction: row; /* Alinea hijos horizontalmente */
+        gap: 40px;           /* Espacio entre el texto y el mapa */
+        align-items: center; /* Centra verticalmente ambos bloques */
+        padding: 0px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* El texto ocupa el 50% del ancho */
+    .about-text-content {
+        flex: 1;
+    }
+
+    /* El mapa ocupa el otro 50% */
+    .about-map {
+        flex: 1;
+        min-width: 300px; /* Asegura que no se haga demasiado pequeño */
+    }
+
+    .about-map iframe {
+        border-radius: 15px; /* Bordes redondeados para el mapa */
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra elegante */
+    }
+
+    /* Adaptación para móviles: si la pantalla es estrecha, se ponen uno sobre otro */
+    @media (max-width: 768px) {
+        .about-container {
+            flex-direction: column;
+        }
+        .about-map {
+            width: 100%;
+        }
+    }
+
+    /* Estilos extra para tus tarjetas de horario */
+    .hours-card {
+        background: #f9f4ef;
+        padding: 0px;
+        margin-top: 15px;
+        border-radius: 8px;
+    }
